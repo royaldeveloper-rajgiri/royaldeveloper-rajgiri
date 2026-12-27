@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://github.com/royaldeveloper-rajgiri.png" alt="Raj Giri" width="160" />
+</p>
+
 # Hi, I'm Raj Giri
 
 **Founder & Web Developer at [Royal Web Service](https://royalwebservice.in) — Gorakhpur, India**
@@ -18,11 +22,25 @@ I build business websites and web applications for shops, clinics, hotels, resta
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-**Currently learning:** Node.js, React, cloud deployment basics
+**Currently learning:** React, cloud deployment basics, advanced AI workflows
+
+## AI-Assisted, Advanced Workflow
+
+I use AI as a force multiplier in my development process — with human review at every step:
+
+- **AI pair-programming** — prototyping features fast, then reading and verifying the code manually in VS Code before it ships
+- **AI code review & debugging** — security checks, edge-case hunting and refactoring suggestions, tested before merging
+- **REST APIs** — building and consuming REST APIs with JSON: payment gateways, SMS, WhatsApp click-to-chat, Google services and third-party integrations
+- **Automation** — AI-assisted SEO workflows, lead systems, chatbots, scheduled content and daily open-source publishing with human approval
+- **Documentation & testing** — READMEs, test cases and explanations generated with AI, checked against the real code
+
+AI writes drafts. I make the decisions, test the result and own the final code.
 
 ## Featured Projects
 
