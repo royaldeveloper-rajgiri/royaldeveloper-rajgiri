@@ -57,7 +57,7 @@ Coding is only half the job. I also handle the systems my code runs on:
 
 | Project | What it does | Stack |
 |---|---|---|
-| [GST Invoice Generator](https://github.com/royaldeveloper-rajgiri/gst-invoice-generator) | Free, privacy-first GST invoices for Indian small businesses — CGST/SGST, IGST, amount in words, print/PDF. Data never leaves the browser. | HTML, CSS, JavaScript |
+| [GST Invoice Generator](https://github.com/royaldeveloper-rajgiri/gst-invoice-generator) | Free, privacy-first GST invoices for Indian small businesses — CGST/SGST, IGST, amount in words, print/PDF. Data never leaves the browser. [Live demo](https://royaldeveloper-rajgiri.github.io/gst-invoice-generator/) | HTML, CSS, JavaScript |
 | [Hotel Management System](https://github.com/royaldeveloper-rajgiri/Hotel-management-system) | Rooms, bookings, guests, GST billing, food orders, staff payroll and reports for hotels. | PHP, MySQL, Bootstrap |
 | [Restaurant Management System](https://github.com/royaldeveloper-rajgiri/Restaurant-management-system) | Menu, orders, tables, kitchen, billing, inventory, staff and reports for restaurants. | PHP, MySQL, Bootstrap |
 | [Royal Web Service](https://royalwebservice.in) | My company's live website — services, portfolio, offers, customer login, admin panel and SEO system. | PHP, MySQL, JavaScript |
@@ -65,6 +65,10 @@ Coding is only half the job. I also handle the systems my code runs on:
 ## Open Source, Daily
 
 Every day I publish one new, original, tested open-source project — mostly tools that Indian small businesses and developers actually need. Star the ones you use, and open an issue if you want a feature.
+
+## Achievements
+
+Pull Shark x2, YOLO, Quickdraw and GitHub Developer Program Member — earned through daily open-source work, merged pull requests and community answers.
 
 ## Connect
 
