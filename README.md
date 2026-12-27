@@ -28,6 +28,8 @@ I build business websites and web applications for shops, clinics, hotels, resta
 ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
+**Languages I work in:** PHP, JavaScript, Python, HTML, CSS, SQL — with Tailwind CSS, Node.js, MySQL and WordPress in my daily stack. I read and understand code across this stack, which is how I review AI-generated code line by line before it ships.
+
 **Currently learning:** React, cloud deployment basics, advanced AI workflows
 
 ## AI-Assisted, Advanced Workflow
@@ -41,6 +43,15 @@ I use AI as a force multiplier in my development process — with human review a
 - **Documentation & testing** — READMEs, test cases and explanations generated with AI, checked against the real code
 
 AI writes drafts. I make the decisions, test the result and own the final code.
+
+## Security, Cloud & Networking
+
+Coding is only half the job. I also handle the systems my code runs on:
+
+- **Code reading & security testing** — I read the full AI-generated code myself, then test it: login and error states, input validation, SQL injection and XSS checks, exposed credentials, and saved-data behaviour after reload
+- **Cloud computing** — setting up cloud servers, connecting them with websites and databases, and keeping services running and reachable
+- **Networking** — domains, DNS, SSL, hosting panels and server connectivity; diagnosing why a site or service is down and bringing it back
+- **Hosting management** — reseller hosting, cPanel administration, backups, and keeping client websites fast and online
 
 ## Featured Projects
 
