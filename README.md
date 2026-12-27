@@ -138,9 +138,13 @@
 
 ## 🚀 Featured Projects
 
+**Latest open-source tool:** [GST Invoice Generator](https://github.com/royaldeveloper-rajgiri/gst-invoice-generator) — free, privacy-first GST invoices for Indian small businesses. Publishing one open-source tool every day.
+
+Founder & Web Developer at [Royal Web Service](https://royalwebservice.in), Gorakhpur, India.
+
 <div align="center">
 
-| 🏨 **Hotel Management System** | 🏯 **Restaurant Management System*** | 🌐 **Portfolio Website** |
+| 🏨 [**Hotel Management System**](https://github.com/royaldeveloper-rajgiri/Hotel-management-system) | 🏯 [**Restaurant Management System**](https://github.com/royaldeveloper-rajgiri/Restaurant-management-system) | 🌐 **Portfolio Website** |
 |---|---|---|
 | Complete hotel booking & management system |  Restaurant Billing Management Software | Personal portfolio showcasing projects & skills |
 | **PHP, MySQL, Bootstrap, JavaScript** | **PHP, MySQL, Dashboard, User Mgmt** | **https://royalgiri.fun** |
@@ -193,7 +197,7 @@
 [![Website](https://img.shields.io/badge/Website-royalgiri.fun-00e5ff?style=for-the-badge&logo=google-chrome&logoColor=white&labelColor=030308)](https://royalgiri.fun)
 [![GitHub](https://img.shields.io/badge/GitHub-royaldeveloper--rajgiri-b347d9?style=for-the-badge&logo=github&logoColor=white&labelColor=030308)](https://github.com/royaldeveloper-rajgiri)
 [![Email](https://img.shields.io/badge/Email-rg894710%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=030308)](mailto:rg894710@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Raj%20Giri-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=030308)](www.linkedin.com/in/royal-raj-giri)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Raj%20Giri-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=030308)](https://www.linkedin.com/in/royal-raj-giri)
 [![LeetCode](https://img.shields.io/badge/LeetCode-Raj%20Giri-FFA116?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=030308)](https://leetcode.com/u/Rajgiri0001/)
 
 </div>
