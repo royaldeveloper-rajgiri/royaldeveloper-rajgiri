@@ -2,7 +2,7 @@
   <img src="https://github.com/royaldeveloper-rajgiri.png" alt="Raj Giri" width="160" />
 </p>
 
-# Hi, I'm Raj Gir
+# Hi, I'm Raj Giri
 
 **Founder & Web Developer at [Royal Web Service](https://royalwebservice.in) — Gorakhpur, India**
 
